@@ -1,5 +1,5 @@
 const clientId = "a357eb65de0c443b850aca211df1b470"; 
-const redirectUri = "http://127.0.0.1:5501/"; // mesma do dashboard Spotify
+const redirectUri = "https://moodtunes-self.vercel.app/"; // mesma do dashboard Spotify
 
 const scopes = [
   "playlist-read-private",
@@ -26,7 +26,7 @@ async function handleRedirect() {
 
   if (code) {
     try {
-      const response = await fetch("http://localhost:3000/auth/callback", {
+      const response = await fetch("https://moodtunes-api-2zwg.onrender.com/auth/callback", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ code }),
