@@ -38,7 +38,7 @@ async function handleRedirect() {
         localStorage.setItem("spotify_token", data.access_token);
         localStorage.setItem("spotify_refresh", data.refresh_token);
 
-        console.log("Tokens recebidos:", data);
+        
 
         // Remove "?code=..." da URL
         window.history.replaceState({}, document.title, redirectUri);
