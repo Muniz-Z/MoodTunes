@@ -1,13 +1,13 @@
+
 {
   "name": "moodtunes",
   "version": "1.0.0",
   "type": "module",
-  "description": "",
-  "main": "index.js",
+  "description": "Aplicação web de playlists baseadas no humor",
+  "main": "src/Scripts/server.js",
   "scripts": {
-  "start": "node src/Scripts/server.js",
-  "test": "echo \"Error: no test specified\" && exit 1"
-},
+    "start": "node src/Scripts/server.js"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
