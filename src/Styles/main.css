@@ -1,0 +1,438 @@
+/* ================================
+   FONTES
+   ================================ */
+@font-face {
+    font-family: 'Inter';
+    src: url('/assets/Fonts/Inter_18pt-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('/assets/Fonts/Inter_18pt-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('/assets/Fonts/Poppins-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('/assets/Fonts/Poppins-Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+}
+
+/* ================================
+   VARIÁVEIS GLOBAIS
+   ================================ */
+:root {
+    /* Cores */
+    --color-primary: #6C63FF;
+    --color-secondary: #FF6584;
+    --color-bg: #F9FAFB;
+    --color-text: #1F2937;
+    --color-text-light: #4B5563;
+    --color-dark: #111827;
+
+    /* Fontes */
+    --font-body: 'Inter', sans-serif;
+    --font-title: 'Poppins', sans-serif;
+}
+
+/* ================================
+   RESET / BASE
+   ================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-body);
+    font-size: 16px;
+    color: var(--color-text);
+    background-color: var(--color-bg);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+/* ================================
+   HEADER
+   ================================ */
+.header {
+    width: 100%;
+    background-color: var(--color-dark);
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.8rem 6.2rem;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Logo */
+.header .logo a {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #fff;
+    font-family: var(--font-title);
+    font-weight: 600;
+    font-size: 1.4rem; /* ~20px */
+    gap: 0.8rem;
+}
+
+.header .logo img {
+    width: 27px;
+    height: 27px;
+}
+
+/* Overlay Menu */
+.overlay-menu {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.overlay-menu ul {
+  list-style: none;
+  text-align: center;
+}
+
+.overlay-menu li {
+  margin: 20px 0;
+}
+
+.overlay-menu a {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2rem;
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.overlay-menu a:hover {
+  color: #1db954; /* verdinho estilo Spotify */
+}
+/* Escondido por padrão */
+.overlay-menu[hidden] {
+    display: none;
+}
+
+
+/* Ações (usuário + hambúrguer) */
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+/* ===== Login Button ===== */
+.login-btn {
+  background-color: transparent; /* sem fundo */
+  border: 1px solid #111;        /* borda simples */
+  border-radius: 20px;           /* cantos arredondados */
+  padding: 5px 12px;             /* espaço interno */
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.login-btn:hover {
+  background-color: #111;
+  color: #fff;
+}
+/* ===== User Icon ===== */
+.user-btn {
+    border: none;           /* remove borda */
+    background: none;       /* remove fundo */
+    padding-right: 17px;             /* remove espaçamento extra */
+    cursor: pointer;
+}
+
+.user-btn img {
+    width: 17px;            /* controla tamanho */
+    height: 17px;
+    object-fit: cover;
+    display: block;
+}
+.logout-menu {
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 6px 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  z-index: 999;
+}
+
+.logout-menu button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+  color: #111;
+}
+
+.logout-menu button:hover {
+  color: #e53935; /* vermelho */
+}
+
+/* ===== Hamburger Menu sempre visível ===== */
+.hamburger {
+    display: flex !important;          /* sempre visível */
+    flex-direction: column;
+    justify-content: center;
+    gap: 3px;
+    width: 17px;
+    height: 17px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+}
+
+.hamburger-line {
+    width: 100%;
+    height: 3px;
+    background-color: #111;
+    border-radius: 2px;
+}
+#Chamada {
+  background-color: #f4f4f4; /* cinza bem clarinho */
+  text-align: center;
+  padding: 150px 20px;
+}
+
+#Chamada h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #1db954, #1d8fdb);
+  background-clip: text;
+  -webkit-background-clip: text; /* necessário p/ Chrome, Safari, Edge */
+  color: transparent;
+  -webkit-text-fill-color: transparent; /* necessário p/ Safari */
+  margin-bottom: 20px;
+}
+
+#Chamada h3 {
+  font-size: 1.4rem;
+  font-weight: 400;
+  color: #6e6e6e; /* cinza escuro */
+}
+#Felling {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+#Felling h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  font-weight: 600;
+}
+
+#Card_felling {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #fff;
+  border: 2px solid #eee;
+  border-radius: 15px;
+  padding: 20px;
+  width: 160px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #9b59b6; /* cor destaque */
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.card .emoji {
+  font-size: 2rem;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 5px;
+}
+
+.card p {
+  font-size: 0.9rem;
+  color: #666;
+}
+#playlist {
+    padding-top: 110px;
+}
+
+/* ====== SEÇÃO INFOS ====== */
+#Infos {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: #f9f9f9;
+}
+
+#Infos > h1 {
+  font-size: 2rem;
+  margin-bottom: 3rem;
+  font-weight: 700;
+  color: #111;
+}
+
+/* container com os 3 itens */
+#Infos .features {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 2.5rem;
+}
+
+/* cada item */
+#Infos article {
+  max-width: 300px;
+}
+
+/* círculo com ícone */
+#Infos article .icon-circle {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: #eaeaea;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 1rem auto;
+}
+
+#Infos article img {
+  width: 40px;
+  height: 40px;
+}
+
+/* título abaixo do ícone */
+#Infos article h2 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 0.5rem;
+}
+
+/* descrição */
+#Infos article p {
+  font-size: 1rem;
+  font-weight: 400;
+  color: #555;
+  line-height: 1.4;
+}
+footer {
+  background-color: #0b1120; /* fundo escuro */
+  color: #fff; /* texto branco */
+  text-align: center;
+  padding: 3rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+/* Logo + Nome */
+footer div:first-child {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+/* Slogan */
+footer h3 {
+  font-size: 1rem;
+  font-weight: 400;
+  color: #cbd5e1; /* cinzinha claro */
+}
+
+/* Ícones sociais */
+#Social {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+#Social img {
+  width: 28px;
+  height: 28px;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+#Social img:hover {
+  transform: scale(1.1);
+  opacity: 0.8;
+}
+
+/* Final */
+#Finish {
+  font-size: 0.8rem;
+  color: #94a3b8; /* cinzinha suave */
+}
+/* ================================
+   RESPONSIVIDADE
+   ================================ */
+@media (min-width: 768px) {
+    .navbar {
+        position: static;
+        width: auto;
+        background: none;
+        border-radius: 0;
+        overflow: visible;
+    }
+
+    .nav-links {
+        flex-direction: row;
+        gap: 2rem;
+    }
+
+    .nav-links li a {
+        padding: 0;
+        font-size: 1rem;
+        color: #fff;
+    }
+
+    .hamburger {
+        display: none;
+    }
+    #Infos {
+        flex-direction: row;
+        justify-content: center;
+        gap: 2rem;
+  }
+}

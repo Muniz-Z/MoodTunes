@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="src/Styles/main.css">
+    <title>MoodTunes</title>
+</head>
+<body>
+<header class="header"> 
+    <!-- Logo -->
+    <div class="logo">
+        <a href="/" class="brand">
+            <img src="assets/Icons/headphone.png" alt="Logo MoodTunes">
+            <span>MoodTunes</span>
+        </a>
+    </div>
+
+<div class="actions">
+  <!-- Botão de Login -->
+  <button id="login-btn" class="login-btn">Fazer login</button>
+
+  <!-- Ícone de usuário (fica escondido até logar) -->
+  <button class="user-btn" aria-label="Perfil do usuário" style="display:none;">
+    <img src="assets/Icons/user.png" alt="Usuário">
+  </button>
+
+  <button id="hamburger" class="hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="overlay-menu">
+    <span class="hamburger-line"></span>
+    <span class="hamburger-line"></span>
+    <span class="hamburger-line"></span>
+  </button>
+</div>
+</header>
+
+
+    <main>
+        <section id="Chamada">
+            <h1>Deixe seu humor guiar a trilha sonora do seu dia!</h1>
+            <h3>Descubra playlists personalizadas baseadas no seu estado de espírito atual</h3>
+        </section>
+        <section id="Felling">
+  <h2>Como você está se sentindo hoje?</h2>
+  
+  <div id="Card_felling">
+    <div class="card" data-mood="animado">
+      <span class="emoji">😊</span>
+      <h3>Animado</h3>
+      <p>Energia alta</p>
+    </div>
+
+    <div class="card" data-mood="relax">
+      <span class="emoji">😌</span>
+      <h3>Relax</h3>
+      <p>Momento zen</p>
+    </div>
+
+    <div class="card" data-mood="focado">
+      <span class="emoji">🎯</span>
+      <h3>Focado</h3>
+      <p>Concentração</p>
+    </div>
+
+    <div class="card" data-mood="triste">
+      <span class="emoji">😢</span>
+      <h3>Triste</h3>
+      <p>Melancólico</p>
+    </div>
+
+    <div class="card" data-mood="confiante">
+      <span class="emoji">😎</span>
+      <h3>Confiante</h3>
+      <p>No comando</p>
+    </div>
+  </div>
+
+  <div id="playlist">
+    <span>🎵 Criando sua playlist perfeita...</span>
+      <ul id="playlist-tracks"></ul>
+  </div>
+</section>
+
+       <section id="Infos">
+  <h1>Música que combina com você</h1>
+
+  <div class="features">
+    <article>
+      <div class="icon-circle">
+        <img src="assets/Icons/brain.png" alt="IA">
+      </div>
+      <h2>IA Inteligente</h2>
+      <p>Algoritmo que aprende suas preferências musicais</p>
+    </article>
+
+    <article>
+      <div class="icon-circle">
+        <img src="assets/Icons/like.png" alt="Humor">
+      </div>
+      <h2>Baseado no Humor</h2>
+      <p>Playlists que se adaptam ao seu estado emocional</p>
+    </article>
+
+    <article>
+      <div class="icon-circle">
+        <img src="assets/Icons/spotify.png" alt="Spotify">
+      </div>
+      <h2>Integração Total</h2>
+      <p>Conecte com Spotify, Apple Music e mais</p>
+    </article>
+  </div>
+</section>
+
+        <footer>
+            <div>
+                <img src="assets/Icons/headphone.png" alt="logo">
+                <span>MoodTunes</span>
+            </div>
+            <div><h3>Mude o humor, mude o som. 🎵</h3></div>
+            <div id="Social">
+                <img src="assets/Icons/github.png" alt="github">
+                <img src="assets/Icons/twitter.png" alt="twitter">
+                <img src="assets/Icons/instagram.png" alt="instagram">
+            </div>
+            <div id="Finish">
+                <sub>© 2025 MoodTunes. Feito com ❤️ para os amantes da música.</sub>
+            </div>
+        </footer>
+    </main>
+    <script src="src/Scripts/auth.js"></script>
+    <script type="module" src="src/Scripts/main.js"></script>
+</body>
+</html>
